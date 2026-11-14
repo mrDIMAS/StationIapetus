@@ -1,9 +1,9 @@
 use crate::{
+    CollisionGroups, Game,
     character::{CharacterMessage, CharacterMessageData},
     highlight::HighlightEntry,
-    player::{camera::CameraController, Player},
-    weapon::{find_parent_character, Weapon, WeaponMessage, WeaponMessageData},
-    CollisionGroups, Game,
+    player::{Player, camera::CameraController},
+    weapon::{Weapon, WeaponMessage, WeaponMessageData, find_parent_character},
 };
 use fyrox::{
     core::{
@@ -20,8 +20,9 @@ use fyrox::{
     keyboard::{KeyCode, PhysicalKey},
     plugin::error::GameResult,
     scene::{
-        collider::{BitMask, Collider, InteractionGroups},
-        graph::{physics::RayCastOptions, Graph},
+        bitmask::BitMask,
+        collider::{Collider, InteractionGroups},
+        graph::{Graph, physics::RayCastOptions},
         node::Node,
         rigidbody::{RigidBody, RigidBodyType},
     },

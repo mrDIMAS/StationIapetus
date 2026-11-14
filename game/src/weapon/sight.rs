@@ -1,8 +1,8 @@
 use crate::{
+    CollisionGroups,
     character::{CharacterMessage, CharacterMessageData},
     level::hit_box::HitBoxMessage,
     weapon::find_parent_character,
-    CollisionGroups,
 };
 use fyrox::{
     core::{
@@ -17,8 +17,9 @@ use fyrox::{
     graph::{NodeWrapper, SceneGraph},
     plugin::error::GameResult,
     scene::{
-        collider::{BitMask, InteractionGroups},
-        graph::{physics::RayCastOptions, Graph},
+        bitmask::BitMask,
+        collider::InteractionGroups,
+        graph::{Graph, physics::RayCastOptions},
         light::BaseLight,
         mesh::Mesh,
         node::Node,

@@ -1,5 +1,5 @@
 use crate::Game;
-use fyrox::scene::collider::BitMask;
+use fyrox::scene::bitmask::BitMask;
 use fyrox::{
     core::{color::Color, pool::Handle, sstorage::ImmutableString},
     fxhash::FxHashMap,
@@ -11,11 +11,12 @@ use fyrox::{
         server::GraphicsServer,
     },
     renderer::{
+        RenderPassStatistics, SceneRenderPass, SceneRenderPassContext,
         bundle::{RenderContext, RenderDataBundleStorage},
-        cache::shader::{binding, property, PropertyGroup, RenderMaterial, RenderPassContainer},
-        make_viewport_matrix, RenderPassStatistics, SceneRenderPass, SceneRenderPassContext,
+        cache::shader::{PropertyGroup, RenderMaterial, RenderPassContainer, binding, property},
+        make_viewport_matrix,
     },
-    scene::{node::Node, Scene},
+    scene::{Scene, node::Node},
 };
 use std::{
     any::TypeId,

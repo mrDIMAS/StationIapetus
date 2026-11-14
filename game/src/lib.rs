@@ -828,7 +828,7 @@ impl Plugin for Game {
         if let Some(scene_path) = scene_path {
             if let Some(ext) = Path::new(scene_path).extension() {
                 if ext == "ui" {
-                    ctx.load_ui(scene_path, |result, game: &mut Game, ctx| {
+                    ctx.load_ui(scene_path, |result, _: &mut Game, ctx| {
                         ctx.user_interfaces.add(result?.payload);
                         Ok(())
                     });

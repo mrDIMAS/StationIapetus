@@ -1,11 +1,11 @@
 use crate::level::hit_box::HitBoxDamage;
 use crate::{
+    CollisionGroups, Game, Weapon,
     character::{Character, DamageDealer, DamagePosition},
     level::{
         decal::Decal,
         hit_box::{HitBox, HitBoxMessage},
     },
-    CollisionGroups, Game, Weapon,
 };
 use fyrox::graph::NodeWrapper;
 use fyrox::plugin::error::GameResult;
@@ -13,7 +13,7 @@ use fyrox::{
     core::{
         algebra::{Point3, Vector3},
         color::Color,
-        math::{ray::Ray, vector_to_quat, Vector3Ext},
+        math::{Vector3Ext, ray::Ray, vector_to_quat},
         pool::Handle,
         reflect::prelude::*,
         visitor::prelude::*,
@@ -22,14 +22,15 @@ use fyrox::{
     rand::seq::SliceRandom,
     resource::model::{ModelResource, ModelResourceExtension},
     scene::{
-        collider::{BitMask, Collider, InteractionGroups},
+        Scene,
+        bitmask::BitMask,
+        collider::{Collider, InteractionGroups},
         graph::{
-            physics::{FeatureId, Intersection, RayCastOptions},
             Graph,
+            physics::{FeatureId, Intersection, RayCastOptions},
         },
         node::Node,
         rigidbody::RigidBody,
-        Scene,
     },
     script::{RoutingStrategy, ScriptContext, ScriptTrait},
 };
