@@ -8,7 +8,8 @@ use station_iapetus::gui::journal::JournalEntryDefinitionContainer;
 #[cfg(not(feature = "dylib"))]
 mod editor_plugin {
     use fyrox::engine::ApplicationLoopController;
-    use fyroxed_base::{plugin::EditorPlugin, scene::GameScene, Editor};
+    use fyroxed_base::game_scene::GameScene;
+    use fyroxed_base::{Editor, plugin::EditorPlugin};
     use station_iapetus::level::arrival::enemy_trap::EnemyTrap;
 
     pub struct EditorExtension {}

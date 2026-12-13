@@ -1,7 +1,7 @@
 FTAX:0;
 __ROOT__[]
 {
-	Ui[ScreenSize<vec2f32:945; 659>VisualDebug<bool:false>CursorPosition<vec2f32:0; 0>DoubleClickTimeSlice<f32:0.5>TooltipAppearDelay<f32:0.55>]
+	Ui[ScreenSize<vec2f32:1262; 929>VisualDebug<bool:false>CursorPosition<vec2f32:0; 0>DoubleClickTimeSlice<f32:0.5>TooltipAppearDelay<f32:0.55>]
 	{
 		Nodes[]
 		{
@@ -45,16 +45,22 @@ __ROOT__[]
 									MaxSize[Value<vec2f32:inf; inf>Flags<u8:1>]{}
 									Background[Flags<u8:1>]
 									{
-										Value[Id<u32:0>]
+										Value[Id<u32:1>]
 										{
-											0[R<u8:50>G<u8:50>B<u8:50>A<u8:255>]{}
+											0[Id<u32:0>]
+											{
+												0[R<u8:50>G<u8:50>B<u8:50>A<u8:255>]{}
+											}
 										}
 									}
 									Foreground[Flags<u8:1>]
 									{
-										Value[Id<u32:0>]
+										Value[Id<u32:1>]
 										{
-											0[R<u8:255>G<u8:255>B<u8:255>A<u8:255>]{}
+											0[Id<u32:0>]
+											{
+												0[R<u8:255>G<u8:255>B<u8:255>A<u8:255>]{}
+											}
 										}
 									}
 									Row[Value<u64:0>Flags<u8:1>]{}
@@ -81,9 +87,12 @@ __ROOT__[]
 									ZIndex[Value<u64:0>Flags<u8:1>]{}
 									AllowDrag[Value<bool:false>Flags<u8:1>]{}
 									AllowDrop[Value<bool:false>Flags<u8:1>]{}
-									Style[IsSome<u8:1>]
+									Style[Flags<u8:1>]
 									{
-										Data[Uuid<uuid:1e0716e8-e728-491c-a65b-ca11b15048be>]{}
+										Value[IsSome<u8:1>]
+										{
+											Data[Uuid<uuid:1e0716e8-e728-491c-a65b-ca11b15048be>]{}
+										}
 									}
 									DrawOnTop[Value<bool:false>Flags<u8:1>]{}
 									Enabled[Value<bool:true>Flags<u8:1>]{}
@@ -135,7 +144,7 @@ __ROOT__[]
 						{
 							WidgetData[]
 							{
-								Widget[Name<str:"LoadGame">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 322; 257; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:true>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:true>Id<uuid:ec3b6395-1a2a-40ae-97e0-cfd40bd0da3f>IsResourceInstanceRoot<bool:true>]
+								Widget[Name<str:"LoadGame">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 481; 392; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:true>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:true>Id<uuid:ec3b6395-1a2a-40ae-97e0-cfd40bd0da3f>IsResourceInstanceRoot<bool:true>]
 								{
 									Handle[Index<u32:6>Generation<u32:1>]{}
 									DesiredLocalPosition[Value<vec2f32:186; 385>Flags<u8:1>]{}
@@ -144,10 +153,6 @@ __ROOT__[]
 										Item0[Index<u32:7>Generation<u32:1>]{}
 									}
 									Parent[Index<u32:9>Generation<u32:1>]{}
-									Style[IsSome<u8:1>]
-									{
-										Data[Uuid<uuid:1e0716e8-e728-491c-a65b-ca11b15048be>]{}
-									}
 									Tooltip[IsSome<u8:0>]{}
 									ContextMenu[IsSome<u8:0>]{}
 									Resource[IsSome<u8:1>]
@@ -171,7 +176,7 @@ __ROOT__[]
 							{
 								Border[]
 								{
-									Widget[Name<str:"">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 322; 257; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:false>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:false>Id<uuid:dbc34a31-61f2-4195-954f-792789e1d5c6>IsResourceInstanceRoot<bool:false>]
+									Widget[Name<str:"">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 481; 392; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:false>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:false>Id<uuid:dbc34a31-61f2-4195-954f-792789e1d5c6>IsResourceInstanceRoot<bool:false>]
 									{
 										Handle[Index<u32:7>Generation<u32:1>]{}
 										Children[Length<u32:1>]
@@ -179,10 +184,6 @@ __ROOT__[]
 											Item0[Index<u32:8>Generation<u32:1>]{}
 										}
 										Parent[Index<u32:6>Generation<u32:1>]{}
-										Style[IsSome<u8:1>]
-										{
-											Data[Uuid<uuid:1e0716e8-e728-491c-a65b-ca11b15048be>]{}
-										}
 										Tooltip[IsSome<u8:0>]{}
 										ContextMenu[IsSome<u8:0>]{}
 										Resource[IsSome<u8:1>]
@@ -204,15 +205,11 @@ __ROOT__[]
 						{
 							WidgetData[]
 							{
-								Widget[Name<str:"">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 326; 261; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:false>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:false>Id<uuid:8a25e781-8c7d-4f49-9ccf-8757cf154233>IsResourceInstanceRoot<bool:false>]
+								Widget[Name<str:"">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 485; 396; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:false>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:false>Id<uuid:8a25e781-8c7d-4f49-9ccf-8757cf154233>IsResourceInstanceRoot<bool:false>]
 								{
 									Handle[Index<u32:8>Generation<u32:1>]{}
 									Children[Length<u32:0>]{}
 									Parent[Index<u32:7>Generation<u32:1>]{}
-									Style[IsSome<u8:1>]
-									{
-										Data[Uuid<uuid:1e0716e8-e728-491c-a65b-ca11b15048be>]{}
-									}
 									Tooltip[IsSome<u8:0>]{}
 									ContextMenu[IsSome<u8:0>]{}
 									Resource[IsSome<u8:1>]
@@ -249,7 +246,7 @@ __ROOT__[]
 						{
 							WidgetData[]
 							{
-								Widget[Name<str:"Stack Panel">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 0; 199; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:false>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:false>Id<uuid:c9928369-1cd3-477a-9b86-a291e6ae4f9f>IsResourceInstanceRoot<bool:false>]
+								Widget[Name<str:"Stack Panel">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 0; 334; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:false>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:false>Id<uuid:c9928369-1cd3-477a-9b86-a291e6ae4f9f>IsResourceInstanceRoot<bool:false>]
 								{
 									Handle[Index<u32:9>Generation<u32:1>]{}
 									DesiredLocalPosition[Value<vec2f32:0; 0>Flags<u8:1>]{}
@@ -259,16 +256,22 @@ __ROOT__[]
 									MaxSize[Value<vec2f32:inf; inf>Flags<u8:1>]{}
 									Background[Flags<u8:1>]
 									{
-										Value[Id<u32:0>]
+										Value[Id<u32:1>]
 										{
-											0[R<u8:50>G<u8:50>B<u8:50>A<u8:255>]{}
+											0[Id<u32:0>]
+											{
+												0[R<u8:50>G<u8:50>B<u8:50>A<u8:255>]{}
+											}
 										}
 									}
 									Foreground[Flags<u8:1>]
 									{
-										Value[Id<u32:0>]
+										Value[Id<u32:1>]
 										{
-											0[R<u8:255>G<u8:255>B<u8:255>A<u8:255>]{}
+											0[Id<u32:0>]
+											{
+												0[R<u8:255>G<u8:255>B<u8:255>A<u8:255>]{}
+											}
 										}
 									}
 									Row[Value<u64:0>Flags<u8:1>]{}
@@ -298,9 +301,12 @@ __ROOT__[]
 									ZIndex[Value<u64:0>Flags<u8:1>]{}
 									AllowDrag[Value<bool:false>Flags<u8:1>]{}
 									AllowDrop[Value<bool:false>Flags<u8:1>]{}
-									Style[IsSome<u8:1>]
+									Style[Flags<u8:1>]
 									{
-										Data[Uuid<uuid:1e0716e8-e728-491c-a65b-ca11b15048be>]{}
+										Value[IsSome<u8:1>]
+										{
+											Data[Uuid<uuid:1e0716e8-e728-491c-a65b-ca11b15048be>]{}
+										}
 									}
 									DrawOnTop[Value<bool:false>Flags<u8:1>]{}
 									Enabled[Value<bool:true>Flags<u8:1>]{}
@@ -356,7 +362,7 @@ __ROOT__[]
 						{
 							WidgetData[]
 							{
-								Widget[Name<str:"ExitToMenu">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 322; 326; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:true>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:true>Id<uuid:d0961ff3-f6ea-46b8-af6f-e378643f87a1>IsResourceInstanceRoot<bool:true>]
+								Widget[Name<str:"ExitToMenu">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 481; 461; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:true>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:true>Id<uuid:d0961ff3-f6ea-46b8-af6f-e378643f87a1>IsResourceInstanceRoot<bool:true>]
 								{
 									Handle[Index<u32:10>Generation<u32:1>]{}
 									DesiredLocalPosition[Value<vec2f32:186; 385>Flags<u8:1>]{}
@@ -369,10 +375,6 @@ __ROOT__[]
 										Item0[Index<u32:11>Generation<u32:1>]{}
 									}
 									Parent[Index<u32:9>Generation<u32:1>]{}
-									Style[IsSome<u8:1>]
-									{
-										Data[Uuid<uuid:1e0716e8-e728-491c-a65b-ca11b15048be>]{}
-									}
 									Tooltip[IsSome<u8:0>]{}
 									ContextMenu[IsSome<u8:0>]{}
 									Resource[IsSome<u8:1>]
@@ -396,7 +398,7 @@ __ROOT__[]
 							{
 								Border[]
 								{
-									Widget[Name<str:"">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 322; 326; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:false>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:false>Id<uuid:43c4c274-89ed-47e8-a5e0-6031643757b9>IsResourceInstanceRoot<bool:false>]
+									Widget[Name<str:"">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 481; 461; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:false>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:false>Id<uuid:43c4c274-89ed-47e8-a5e0-6031643757b9>IsResourceInstanceRoot<bool:false>]
 									{
 										Handle[Index<u32:11>Generation<u32:1>]{}
 										Children[Length<u32:1>]
@@ -404,10 +406,6 @@ __ROOT__[]
 											Item0[Index<u32:12>Generation<u32:1>]{}
 										}
 										Parent[Index<u32:10>Generation<u32:1>]{}
-										Style[IsSome<u8:1>]
-										{
-											Data[Uuid<uuid:1e0716e8-e728-491c-a65b-ca11b15048be>]{}
-										}
 										Tooltip[IsSome<u8:0>]{}
 										ContextMenu[IsSome<u8:0>]{}
 										Resource[IsSome<u8:1>]
@@ -429,15 +427,11 @@ __ROOT__[]
 						{
 							WidgetData[]
 							{
-								Widget[Name<str:"">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 326; 330; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:false>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:false>Id<uuid:0ada544e-26ce-499b-95ea-7026c9fc9697>IsResourceInstanceRoot<bool:false>]
+								Widget[Name<str:"">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 485; 465; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:false>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:false>Id<uuid:0ada544e-26ce-499b-95ea-7026c9fc9697>IsResourceInstanceRoot<bool:false>]
 								{
 									Handle[Index<u32:12>Generation<u32:1>]{}
 									Children[Length<u32:0>]{}
 									Parent[Index<u32:11>Generation<u32:1>]{}
-									Style[IsSome<u8:1>]
-									{
-										Data[Uuid<uuid:1e0716e8-e728-491c-a65b-ca11b15048be>]{}
-									}
 									Tooltip[IsSome<u8:0>]{}
 									ContextMenu[IsSome<u8:0>]{}
 									Resource[IsSome<u8:1>]
@@ -474,7 +468,7 @@ __ROOT__[]
 						{
 							WidgetData[]
 							{
-								Widget[Name<str:"ExitGame">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 322; 395; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:true>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:true>Id<uuid:4cc81ab6-0699-4a84-a9a1-5b2bb6ac20a1>IsResourceInstanceRoot<bool:true>]
+								Widget[Name<str:"ExitGame">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 481; 530; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:true>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:true>Id<uuid:4cc81ab6-0699-4a84-a9a1-5b2bb6ac20a1>IsResourceInstanceRoot<bool:true>]
 								{
 									Handle[Index<u32:13>Generation<u32:1>]{}
 									DesiredLocalPosition[Value<vec2f32:186; 385>Flags<u8:1>]{}
@@ -487,10 +481,6 @@ __ROOT__[]
 										Item0[Index<u32:14>Generation<u32:1>]{}
 									}
 									Parent[Index<u32:9>Generation<u32:1>]{}
-									Style[IsSome<u8:1>]
-									{
-										Data[Uuid<uuid:1e0716e8-e728-491c-a65b-ca11b15048be>]{}
-									}
 									Tooltip[IsSome<u8:0>]{}
 									ContextMenu[IsSome<u8:0>]{}
 									Resource[IsSome<u8:1>]
@@ -514,7 +504,7 @@ __ROOT__[]
 							{
 								Border[]
 								{
-									Widget[Name<str:"">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 322; 395; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:false>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:false>Id<uuid:724a1adb-82d2-47f2-ae61-b4ba0c91f441>IsResourceInstanceRoot<bool:false>]
+									Widget[Name<str:"">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 481; 530; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:false>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:false>Id<uuid:724a1adb-82d2-47f2-ae61-b4ba0c91f441>IsResourceInstanceRoot<bool:false>]
 									{
 										Handle[Index<u32:14>Generation<u32:1>]{}
 										Children[Length<u32:1>]
@@ -522,10 +512,6 @@ __ROOT__[]
 											Item0[Index<u32:15>Generation<u32:1>]{}
 										}
 										Parent[Index<u32:13>Generation<u32:1>]{}
-										Style[IsSome<u8:1>]
-										{
-											Data[Uuid<uuid:1e0716e8-e728-491c-a65b-ca11b15048be>]{}
-										}
 										Tooltip[IsSome<u8:0>]{}
 										ContextMenu[IsSome<u8:0>]{}
 										Resource[IsSome<u8:1>]
@@ -547,15 +533,11 @@ __ROOT__[]
 						{
 							WidgetData[]
 							{
-								Widget[Name<str:"">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 326; 399; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:false>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:false>Id<uuid:6d76f196-b44e-4f12-a82d-9c4c4b95feca>IsResourceInstanceRoot<bool:false>]
+								Widget[Name<str:"">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 485; 534; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:false>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:false>Id<uuid:6d76f196-b44e-4f12-a82d-9c4c4b95feca>IsResourceInstanceRoot<bool:false>]
 								{
 									Handle[Index<u32:15>Generation<u32:1>]{}
 									Children[Length<u32:0>]{}
 									Parent[Index<u32:14>Generation<u32:1>]{}
-									Style[IsSome<u8:1>]
-									{
-										Data[Uuid<uuid:1e0716e8-e728-491c-a65b-ca11b15048be>]{}
-									}
 									Tooltip[IsSome<u8:0>]{}
 									ContextMenu[IsSome<u8:0>]{}
 									Resource[IsSome<u8:1>]
@@ -592,7 +574,7 @@ __ROOT__[]
 						{
 							WidgetData[]
 							{
-								Widget[Name<str:"Text">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 0; 199; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:false>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:false>Id<uuid:0aa2c263-ae31-45b7-b645-36f77f0a23ff>IsResourceInstanceRoot<bool:false>]
+								Widget[Name<str:"Text">GlobalVisibility<bool:true>IsMouseDirectlyOver<bool:false>TooltipTime<f32:0.1>LayoutTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>RenderTransform<mat3:1; 0; 0; 0; 1; 0; 0; 0; 1>VisualTransform<mat3:1; 0; 0; 0; 1; 0; 0; 334; 1>PreviewMessages<bool:false>HandleOsEvents<bool:false>NeedUpdate<bool:false>IgnoreLayoutRounding<bool:false>AcceptsInput<bool:false>Id<uuid:0aa2c263-ae31-45b7-b645-36f77f0a23ff>IsResourceInstanceRoot<bool:false>]
 								{
 									Handle[Index<u32:16>Generation<u32:1>]{}
 									DesiredLocalPosition[Value<vec2f32:0; 0>Flags<u8:1>]{}
@@ -602,16 +584,22 @@ __ROOT__[]
 									MaxSize[Value<vec2f32:inf; inf>Flags<u8:1>]{}
 									Background[Flags<u8:1>]
 									{
-										Value[Id<u32:0>]
+										Value[Id<u32:1>]
 										{
-											0[R<u8:50>G<u8:50>B<u8:50>A<u8:255>]{}
+											0[Id<u32:0>]
+											{
+												0[R<u8:50>G<u8:50>B<u8:50>A<u8:255>]{}
+											}
 										}
 									}
 									Foreground[Flags<u8:1>]
 									{
-										Value[Id<u32:0>]
+										Value[Id<u32:1>]
 										{
-											0[R<u8:190>G<u8:190>B<u8:190>A<u8:255>]{}
+											0[Id<u32:0>]
+											{
+												0[R<u8:190>G<u8:190>B<u8:190>A<u8:255>]{}
+											}
 										}
 									}
 									Row[Value<u64:0>Flags<u8:1>]{}
@@ -635,9 +623,12 @@ __ROOT__[]
 									ZIndex[Value<u64:0>Flags<u8:1>]{}
 									AllowDrag[Value<bool:false>Flags<u8:1>]{}
 									AllowDrop[Value<bool:false>Flags<u8:1>]{}
-									Style[IsSome<u8:1>]
+									Style[Flags<u8:1>]
 									{
-										Data[Uuid<uuid:1e0716e8-e728-491c-a65b-ca11b15048be>]{}
+										Value[IsSome<u8:1>]
+										{
+											Data[Uuid<uuid:1e0716e8-e728-491c-a65b-ca11b15048be>]{}
+										}
 									}
 									DrawOnTop[Value<bool:false>Flags<u8:1>]{}
 									Enabled[Value<bool:true>Flags<u8:1>]{}
@@ -714,7 +705,10 @@ __ROOT__[]
 									{
 										Value[IsSome<u8:0>]{}
 									}
-									Height[Value<f32:50>Flags<u8:1>]{}
+									Height[Flags<u8:1>]
+									{
+										Value[Id<u32:1>0<f32:50>]{}
+									}
 									Shadow[Value<bool:false>Flags<u8:1>]{}
 									ShadowBrush[Flags<u8:1>]
 									{

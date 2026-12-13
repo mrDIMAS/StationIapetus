@@ -4,6 +4,7 @@ use crate::{
     level::hit_box::HitBoxMessage,
     weapon::find_parent_character,
 };
+use fyrox::scene::bitmask::BitMask;
 use fyrox::{
     core::{
         algebra::{Point3, Vector3},
@@ -17,7 +18,6 @@ use fyrox::{
     graph::{NodeWrapper, SceneGraph},
     plugin::error::GameResult,
     scene::{
-        bitmask::BitMask,
         collider::InteractionGroups,
         graph::{Graph, physics::RayCastOptions},
         light::BaseLight,

@@ -9,6 +9,7 @@ use crate::{
 };
 use fyrox::graph::NodeWrapper;
 use fyrox::plugin::error::GameResult;
+use fyrox::scene::bitmask::BitMask;
 use fyrox::{
     core::{
         algebra::{Point3, Vector3},
@@ -23,7 +24,6 @@ use fyrox::{
     resource::model::{ModelResource, ModelResourceExtension},
     scene::{
         Scene,
-        bitmask::BitMask,
         collider::{Collider, InteractionGroups},
         graph::{
             Graph,
