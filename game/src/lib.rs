@@ -70,6 +70,7 @@ use crate::{
         sight::LaserSight,
     },
 };
+use fyrox::core::rwlock::RwLockSafeLock;
 use fyrox::graph::SceneGraph;
 use fyrox::gui::inspector::editors::hashmap::HashMapPropertyEditorDefinition;
 use fyrox::{
@@ -440,7 +441,11 @@ impl Game {
 
         self.loading_screen.set_progress(
             ui,
-            ctx.resource_manager.state().loading_progress() as f32 / 100.0,
+            ctx.resource_manager
+                .resources
+                .safe_read()
+                .loading_progress() as f32
+                / 100.0,
         );
 
         if let Some(ref mut level) = self.level {
